@@ -365,6 +365,33 @@ html {
     box-shadow: 0 0 15px rgba(225, 29, 72, 0.5);
 }
 
+.showreel-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    background: rgba(30, 30, 30, 0.5);
+    border: 1px dashed #444;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.showreel-placeholder {
+    color: #999;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.showreel-placeholder a {
+    color: #e11d48;
+    text-decoration: none;
+}
+
+.showreel-placeholder a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
 .photo-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
